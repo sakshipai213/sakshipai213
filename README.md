@@ -8,7 +8,6 @@
 ---
 
 ### About me
-I like building stuff—simple and honest.I focus on bio-related projects: healthcare,environment and anything that helps make people's lives easier.
 
 - 🔭 Currently focused on: Aarogya Mitra,the most serious project I've worked on so far.
 - 👯 Open to: collaborating on healthcare, environmental tech and bio-related projects
