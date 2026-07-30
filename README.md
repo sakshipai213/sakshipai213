@@ -15,14 +15,13 @@
 I like building stuff—simple and honest. I focus on bio-related projects: healthcare, environment, and anything that helps make people's lives easier.
 
 - 🔭 Currently focused on: Aarogya Mitra — the most serious project I've worked on so far.
-- 🌱 Learning: systems programming
 - 👯 Open to: collaborating on healthcare, environmental tech, and bio-related projects
-- ⚡ Fun fact: I love 
+- 🎧 Currently on repeat: ABBA • The Beatles
 
 ---
 
 ### Featured projects
-- 🔸 [Aarogya Mitra](REPO_URL_HERE) — the most serious project I've worked on so far. 
+- 🔸 [Aarogya Mitra](https://github.com/sakshipai213/aarogya_mitra) — the most serious project I've worked on so far. 
 
 
 
@@ -41,11 +40,3 @@ I like building stuff—simple and honest. I focus on bio-related projects: heal
 
 
 ---
-
-If you want this committed to your profile repo, say:
-- "Commit it" and confirm the repo name (sakshipai213/sakshipai213), and
-- Provide the Aarogya Mitra repo URL and the one-line role/impact (or say "no URL" to leave it as text),
-- Tell me if you want SQL icon changed to postgres or sqlite,
-- Tell me whether I should add a default hero.gif or you will upload your own.
-
-Which of the above do you want me to do next?
