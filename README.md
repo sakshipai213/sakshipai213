@@ -11,20 +11,21 @@
 
 - 🔭 Currently focused on: Aarogya Mitra,the most serious project I've worked on so far.
 - 👯 Open to: collaborating on healthcare, environmental tech and bio-related projects
-- 🎧 Currently on repeat: ABBA • The Beatles
+- 🎧 Currently on repeat: The Beatles
 
 ---
 
 ### Featured projects
-- 🔸 [Aarogya Mitra](https://github.com/sakshipai213/aarogya_mitra) 
+- 🔸 [Aarogya Mitra](https://github.com/sakshipai213/aarogya_mitra)
+- 🔸 [Event Management System](https://github.com/sampada115/Event-Management-System)
 
 
 
 
 ### Tech & tools
 <p align="center">
-  <!-- I used MySQL to represent "SQL" — tell me if you want postgres/sqlite instead -->
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git" alt="tech icons" />
+ 
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git,docker,render" alt="tech icons" />
 </p>
 
 ---
