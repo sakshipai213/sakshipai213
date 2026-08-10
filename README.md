@@ -17,6 +17,7 @@
 
 ### Featured projects
 - 🔸 [Aarogya Mitra](https://github.com/sakshipai213/aarogya_mitra)
+- 🔸 [flash-sale-engine](https://github.com/sakshipai213/flash-sale-engine)
 - 🔸 [Event Management System](https://github.com/sampada115/Event-Management-System)
 
 
