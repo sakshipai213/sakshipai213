@@ -15,18 +15,11 @@
 
 ---
 
-### Featured projects
--  [Aarogya Mitra](https://github.com/sakshipai213/aarogya_mitra)
--  [flash-sale-engine](https://github.com/sakshipai213/flash-sale-engine)
--  [Event Management System](https://github.com/sampada115/Event-Management-System)
-
-
-
 
 ### Tech & tools
 <p align="center">
  
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git,docker,render" alt="tech icons" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,git,docker" alt="tech icons" />
 </p>
 
 ---
